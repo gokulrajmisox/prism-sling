@@ -1,0 +1,6 @@
+{
+  "name": "Prism Sling",
+  "description": "A one-thumb 2D physics roguelite where you arrange, rotate, and fuse 24 optical prisms on a 4x4 grid to ricochet orbs through 12 tactical enemy waves and daily challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
